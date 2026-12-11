@@ -6,7 +6,7 @@ Crowd Lab simulates crowds made of two kinds of player: humans who think a few s
 
 Paste any puzzle in plain English. Claude reads the rules, writes a scoring function, tests it, and estimates what AI-assisted entrants will submit. The simulator does the rest.
 
-**Live demo:** _link added on submission_
+**Demo video (50 s):** [docs/crowd-lab-demo.mp4](docs/crowd-lab-demo.mp4)
 
 ![Crowd Lab](docs/crowd-lab-hero.png)
 
